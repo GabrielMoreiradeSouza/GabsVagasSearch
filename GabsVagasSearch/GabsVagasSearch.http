@@ -1,0 +1,6 @@
+@GabsVagasSearch_HostAddress = http://localhost:5237
+
+GET {{GabsVagasSearch_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

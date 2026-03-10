@@ -1,0 +1,12 @@
+C:\Users\Gabriel\source\repos\GabsVagasSearch\GabsVagasSearch.ServiceDefaults\bin\Debug\net10.0\GabsVagasSearch.ServiceDefaults.deps.json
+C:\Users\Gabriel\source\repos\GabsVagasSearch\GabsVagasSearch.ServiceDefaults\bin\Debug\net10.0\GabsVagasSearch.ServiceDefaults.dll
+C:\Users\Gabriel\source\repos\GabsVagasSearch\GabsVagasSearch.ServiceDefaults\bin\Debug\net10.0\GabsVagasSearch.ServiceDefaults.pdb
+C:\Users\Gabriel\source\repos\GabsVagasSearch\GabsVagasSearch.ServiceDefaults\obj\Debug\net10.0\GabsVagasSearch.ServiceDefaults.csproj.AssemblyReference.cache
+C:\Users\Gabriel\source\repos\GabsVagasSearch\GabsVagasSearch.ServiceDefaults\obj\Debug\net10.0\GabsVagasSearch.ServiceDefaults.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gabriel\source\repos\GabsVagasSearch\GabsVagasSearch.ServiceDefaults\obj\Debug\net10.0\GabsVagasSearch.ServiceDefaults.AssemblyInfoInputs.cache
+C:\Users\Gabriel\source\repos\GabsVagasSearch\GabsVagasSearch.ServiceDefaults\obj\Debug\net10.0\GabsVagasSearch.ServiceDefaults.AssemblyInfo.cs
+C:\Users\Gabriel\source\repos\GabsVagasSearch\GabsVagasSearch.ServiceDefaults\obj\Debug\net10.0\GabsVagasSearch.ServiceDefaults.csproj.CoreCompileInputs.cache
+C:\Users\Gabriel\source\repos\GabsVagasSearch\GabsVagasSearch.ServiceDefaults\obj\Debug\net10.0\GabsVagasSearch.ServiceDefaults.dll
+C:\Users\Gabriel\source\repos\GabsVagasSearch\GabsVagasSearch.ServiceDefaults\obj\Debug\net10.0\refint\GabsVagasSearch.ServiceDefaults.dll
+C:\Users\Gabriel\source\repos\GabsVagasSearch\GabsVagasSearch.ServiceDefaults\obj\Debug\net10.0\GabsVagasSearch.ServiceDefaults.pdb
+C:\Users\Gabriel\source\repos\GabsVagasSearch\GabsVagasSearch.ServiceDefaults\obj\Debug\net10.0\ref\GabsVagasSearch.ServiceDefaults.dll

@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="GabsVagasSearch.AppHost/GabsVagasSearch.AppHost.csproj" />
+  <Project Path="GabsVagasSearch.ServiceDefaults/GabsVagasSearch.ServiceDefaults.csproj" />
+  <Project Path="GabsVagasSearch/GabsVagasSearch.csproj" />
+</Solution>
